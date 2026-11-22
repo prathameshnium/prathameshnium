@@ -70,9 +70,9 @@ I'm Prathamesh Deshmukh, a physicist working on **multiferroics and magnetoelect
         <img src="https://raw.githubusercontent.com/prathameshnium/static-files/main/projects/pica/logo/pica-logo-nbg.png" alt="PICA logo" width="28" valign="middle"/>
         <a href="https://pica-python-instrument-control-and-automation.readthedocs.io/en/latest/">PICA</a> — Python Instrument Control & Automation
       </h4>
-      <p>Open-source Python framework (PyVISA) that automates transport and dielectric measurements, from data acquisition to analysis. <a href="https://prathameshnium.github.io/PICA-Python-Instrument-Control-and-Automation/publications/">Preprint</a> (<a href="https://prathameshnium.github.io/PICA-Python-Instrument-Control-and-Automation/publications/pica-paper.pdf">PDF</a>)</p>
+      <p>Open-source Python suite (PyVISA, GPIB/SCPI) that drives Keithley, Keysight, Lakeshore, Cryo-con and Novocontrol instruments for cryogenic resistivity, I-V, dielectric and pyroelectric measurements, from acquisition to analysis. <a href="https://prathameshnium.github.io/PICA-Python-Instrument-Control-and-Automation/publications/">Preprint</a> (<a href="https://prathameshnium.github.io/PICA-Python-Instrument-Control-and-Automation/publications/pica-paper.pdf">PDF</a>)</p>
       <a href="https://pypi.org/project/pica-suite/"><img src="https://img.shields.io/pypi/v/pica-suite?style=flat-square&logo=pypi&logoColor=white&label=PyPI" alt="pica-suite on PyPI"/></a>
-      <a href="https://doi.org/10.5281/zenodo.18377217"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.18377217.svg" alt="PICA Zenodo DOI"/></a>
+      <a href="https://doi.org/10.5281/zenodo.18377216"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.18377216.svg" alt="PICA Zenodo DOI"/></a>
       <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/releases"><img src="https://img.shields.io/github/v/release/prathameshnium/PICA-Python-Instrument-Control-and-Automation?style=flat-square&logo=github" alt="PICA latest release"/></a>
     </td>
     <td width="35%" align="center">
@@ -81,8 +81,8 @@ I'm Prathamesh Deshmukh, a physicist working on **multiferroics and magnetoelect
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4><a href="https://prathameshnium.github.io/ITMS-Hardware/">ITMS</a> — Integrated Transport Measurement System</h4>
-      <p>Open hardware cryogenic platform for high-impedance transport, pyroelectric and magnetodielectric measurements in PPMS (14 T) and LN₂. <a href="https://github.com/prathameshnium/ITMS-Hardware">ITMS on GitHub</a></p>
+      <h4><a href="https://prathameshnium.github.io/ITMS-Integrated-Transport-Measurement-System/">ITMS</a> — Integrated Transport Measurement System</h4>
+      <p>In-house modular cryogenic platform for high-impedance transport, pyroelectric and magnetodielectric measurements in PPMS (14 T) and LN₂. <a href="https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System">ITMS on GitHub</a></p>
     </td>
   </tr>
   <tr>
@@ -91,7 +91,7 @@ I'm Prathamesh Deshmukh, a physicist working on **multiferroics and magnetoelect
         <img src="https://raw.githubusercontent.com/prathameshnium/static-files/main/projects/kusanagi-ai/logo/Kusanagi-AI.png" alt="Kusanagi-AI logo" width="28" valign="middle"/>
         <a href="https://prathameshnium.github.io/Kusanagi-AI/">Kusanagi-AI</a> — local AI tools for researchers
       </h4>
-      <p>Privacy-first LLM apps: desktop apps on Ollama or browser apps with your own key. Includes <i>Orochimaru</i>, a RAG assistant for reading papers; PDFs stay on your machine. <a href="https://github.com/prathameshnium/Kusanagi-AI">Kusanagi-AI on GitHub</a></p>
+      <p>Privacy-first AI apps, offline on Ollama or in the browser with your own key. <i>Orochimaru</i> answers questions across your papers with citations; <i>Kakashi</i> does cited web and paper search. <a href="https://github.com/prathameshnium/Kusanagi-AI">Kusanagi-AI on GitHub</a></p>
     </td>
     <td width="35%" align="center">
       <img src="assets/orochimaru-screenshot.png" alt="Orochimaru RAG research assistant screenshot" width="260"/>
@@ -112,6 +112,4 @@ I'm Prathamesh Deshmukh, a physicist working on **multiferroics and magnetoelect
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=prathameshnium&show_icons=true&hide_border=true&count_private=true&bg_color=193549&title_color=ffab40&text_color=FFFFFF&icon_color=ffab40" alt="Prathamesh Deshmukh GitHub stats"/>
-  <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=prathameshnium&style=flat-square&color=6C93C4" alt="Profile views"/>
 </div>
