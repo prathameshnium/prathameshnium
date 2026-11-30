@@ -106,7 +106,11 @@ I'm Prathamesh Deshmukh, a physicist working on **multiferroics and magnetoelect
 | [Physics-Simulation-Toolkit](https://github.com/prathameshnium/Physics-Simulation-Toolkit) | Ising model, magnetic ordering, dielectric relaxation |
 | [Solid-State-Calculators](https://github.com/prathameshnium/Solid-State-Physics-Calculators) | Arrhenius, Mott-VRH, activation energy |
 | [Python-for-OriginPro](https://github.com/prathameshnium/Python-for-OriginPro) | Scripted plotting in OriginLab |
-| [TupperTransformer](https://github.com/prathameshnium/TupperTransformer) | Bitmap editor for Tupper's self-referential formula |
+
+### Formal Verification & Other Projects
+
+- **Lean 4 formalization contributor** ([Left to Solve profile](https://lefttosolve.com/a/prathameshnium)) — Contributing AI-assisted, kernel-checked Lean 4 proofs and reductions for OEIS conjectures and number theory problems to the community [`open-math-agents`](https://github.com/lefttosolve2/open-math-agents) repository.
+- **[TupperTransformer](https://github.com/prathameshnium/TupperTransformer)** — Bitmap editor for Tupper's self-referential formula.
 
 ---
 
